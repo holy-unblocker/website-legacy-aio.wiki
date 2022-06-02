@@ -1,5 +1,7 @@
 Deploying Holy Unblocker through a terminal is made easy.
 
+(Don't copy the `$` in any of these commands when pasting in a terminal.)
+
 ## Clone
 
 If you opened this repository on Replit, you can skip this step.

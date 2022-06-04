@@ -13,3 +13,7 @@ Vercel is able to build Holy Unblocker, however it won't start because Vercel is
 - Cloudflare Pages
 
 Cloudflare Pages is able to build Holy Unblocker, however it won't start because Cloudflare Pages is a [static host](#static-hosting).
+
+- Koyeb
+
+Koyeb isn't able to build Holy Unblocker because submodules and their dependencies aren't cached which will result in any builds reusing the install cache to fail. When the website is built the first time (cache isn't being reused) and started, Koyeb will report the deployment to be unhealthy because NodeJS will crash.

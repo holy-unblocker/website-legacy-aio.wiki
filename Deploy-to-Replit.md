@@ -8,4 +8,4 @@ Deploying to Replit requires additional steps.
 
 3. Switch from the markdown tab to console.
 
-4. Refer to the instructions in [Deploy via terminal](https://github.com/e9x/website-aio/wiki/Deploy-via-terminal#install). Skip the cloning step.
+4. Refer to the instructions in [Deploy via terminal](https://github.com/holy-unblocker/website-aio/wiki/Deploy-via-terminal#install). Skip the cloning step.

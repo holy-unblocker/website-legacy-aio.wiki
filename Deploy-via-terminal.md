@@ -38,3 +38,9 @@ Once this repository is built, you can select the "Run" button on Replit or run:
 ```sh
 $ npm start
 ```
+
+Alternatively, run on a port
+
+```sh
+$ PORT=8000 npm start
+```

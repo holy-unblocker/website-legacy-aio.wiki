@@ -1,1 +1,0 @@
-Refer to [[Deploy via terminal]]. Make sure to follow the additional instructions for Replit.

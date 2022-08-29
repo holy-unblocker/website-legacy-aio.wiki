@@ -1,10 +1,13 @@
 Deploying Holy Unblocker through a terminal is made easy.
 
-(Don't copy the `$` in any of these commands when pasting in a terminal.)
+> Don't copy the `$` in any of these commands when pasting in a terminal.
+
+## If you opened this repository in Replit:
+- skip the [clone](#clone) step and start at [installing](#install)
+- select "Shell" under tools or the "Shell" tab in the Replit terminal.
+
 
 ## Clone
-
-If you opened this repository on Replit, you can skip this step.
 
 ```sh
 $ git clone https://github.com/e9x/website-aio.git

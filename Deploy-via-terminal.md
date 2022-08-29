@@ -3,7 +3,7 @@ Deploying Holy Unblocker through a terminal is made easy.
 > Don't copy the `$` in any of these commands when pasting in a terminal.
 
 ## If you opened this repository in Replit:
-- skip the [clone](#clone) step and start at [installing](#install)
+- skip the [clone](#clone) step, start at [install](#install)
 - select "Shell" under tools or the "Shell" tab in the Replit terminal.
 
 

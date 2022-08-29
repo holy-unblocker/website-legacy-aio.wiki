@@ -2,7 +2,7 @@
 
 # Manual link 
 
-`https://heroku.com/deploy/?template=https://github.com/[YOUR GITHUB USERNAME]/website-aio`
+`https://heroku.com/deploy/?template=https://github.com/[GITHUB USERNAME]/website-aio`
 
 
 # Beware

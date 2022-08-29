@@ -3,6 +3,16 @@ We encourage you to fork this repository before attempting to deploy to any of t
 How to deploy your forked repository:
 
 1. [Fork this repository](https://github.com/holy-unblocker/website-aio/fork).
-2. Right click the URL of the deploy button and select copy.
-3. Replace the link to this GitHub repository with your forked repository.
+2. Go to any deployment page in [the wiki](https://github.com/holy-unblocker/website-aio/wiki).
+3. Replace `[GITHUB USERNAME]` with your GitHub username.
 
+Example:
+
+> ### Manual Link
+>
+> `https://railway.app/new/template?template=https://github.com/[GITHUB USERNAME]/website-aio`
+
+
+I fork this repository under my account. The link is https://github.com/e9x/website-aio.
+
+I replace `[GITHUB USERNAME]` in the link from [Manual Link](#manual-link) with my account name (e9x). My link is now https://railway.app/new/template?template=https://github.com/e9x/website-aio.

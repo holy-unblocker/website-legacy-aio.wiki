@@ -4,7 +4,6 @@
 
 `https://heroku.com/deploy/?template=https://github.com/[GITHUB USERNAME]/website-aio`
 
-
 # Beware
 
 This repository violates Heroku's acceptable use policy. See [[circumventing deployment restrictions]] to prevent your deployment on Heroku from being immediately flagged.

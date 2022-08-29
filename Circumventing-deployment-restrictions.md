@@ -16,3 +16,5 @@ Example:
 I fork this repository under my account. The link is https://github.com/e9x/website-aio.
 
 I replace `[GITHUB USERNAME]` in the link from [Manual Link](#manual-link) with my account name (e9x). My link is now https://railway.app/new/template?template=https://github.com/e9x/website-aio.
+
+If you forked this repository under a name other than website-aio, replace `website-aio` in the link with your fork's name.

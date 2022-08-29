@@ -1,4 +1,4 @@
-Railway has confirmed this repository violates Railway's Fair Use policy. To prevent your deployment on Railway from being flagged, [fork](https://github.com/holy-unblocker/website-aio/fork) this repository then deploy it to Railway.
+Railway has confirmed this repository violates Railway's Fair Use policy. See [[circumventing deployment restrictions]] to prevent your deployment on Railway from being immediately flagged.
 
 > ## [Not Allowed](https://railway.app/legal/fair-use)
 > - Mirrors/Userbots

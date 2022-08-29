@@ -1,4 +1,4 @@
-This repository violates Heroku's acceptable use policy. To prevent your deployment on Heroku from being flagged, [fork](https://github.com/holy-unblocker/website-aio/fork) this repository then deploy it to Heroku.
+This repository violates Heroku's acceptable use policy. See [[circumventing deployment restrictions]] to prevent your deployment on Heroku from being flagged.
 
 > ## [6. Prohibited Actions](https://www.heroku.com/policy/aup#6-prohibited-actions)
 >

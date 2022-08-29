@@ -1,6 +1,6 @@
 # [![Deploy on Railway](https://binbashbanana.github.io/deploy-buttons/buttons/remade/railway.svg)](https://railway.app/new/template?template=https://github.com/holy-unblocker/website-aio)
 
-# Manual link
+# Manual Link
 
 `https://railway.app/new/template?template=https://github.com/[GITHUB USERNAME]/website-aio`
 

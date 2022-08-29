@@ -1,6 +1,6 @@
 # [![Deploy to Heroku](https://binbashbanana.github.io/deploy-buttons/buttons/remade/heroku.svg)](https://heroku.com/deploy/?template=https://github.com/website-aio/website-aio)
 
-# Manual link 
+# Manual Link 
 
 `https://heroku.com/deploy/?template=https://github.com/[GITHUB USERNAME]/website-aio`
 

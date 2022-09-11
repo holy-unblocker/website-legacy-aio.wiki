@@ -1,5 +1,5 @@
-# [![Deploy to Koyeb](https://www.koyeb.com/static/images/deploy/button.svg)](https://app.koyeb.com/deploy?type=git&repository=github.com/holy-unblocker/website-aio&branch=master&name=website-aio-on-koyeb)
+# [![Deploy to Koyeb](https://www.koyeb.com/static/images/deploy/button.svg)](https://app.koyeb.com/deploy?type=git&repository=github.com/holy-unblocker/website-aio&branch=master&name=website-aio)
 
 # Manual Link 
 
-`https://app.koyeb.com/deploy?type=git&repository=github.com/[GITHUB USERNAME]/website-aio&branch=master&name=website-aio-on-koyeb`
+`https://app.koyeb.com/deploy?type=git&repository=github.com/[GITHUB USERNAME]/website-aio&branch=master&name=website-aio`

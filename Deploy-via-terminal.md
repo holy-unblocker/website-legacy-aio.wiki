@@ -4,8 +4,12 @@ Deploying Holy Unblocker through a terminal is made easy.
 
 ## If you opened this repository in Replit:
 
-- skip the [clone](#clone) step, start at [install](#install).
-- use the Replit terminal instead of the console by selecting "Shell" under tools or selecting the "Shell" tab in the Replit terminal.
+- skip the [clone](#clone) step, start at [install](#install)
+- use the Replit terminal instead of the console by selecting "Shell" under tools or selecting the "Shell" tab in the Replit terminal
+
+## If you opened this repository in Glitch:
+
+- skip the [clone](#clone) step, start at [install](#install)
 
 ## Clone
 
@@ -20,7 +24,10 @@ $ cd website-aio
 $ npm install
 ```
 
-> This process should be brief.
+> If this takes long, you may attempt to omit dev dependencies:
+```sh
+$ npm install --omit=dev
+```
 
 ## Start
 

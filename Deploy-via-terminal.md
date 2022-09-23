@@ -7,10 +7,6 @@ Deploying Holy Unblocker through a terminal is made easy.
 - skip the [clone](#clone) step, start at [install](#install)
 - use the Replit terminal instead of the console by selecting "Shell" under tools or selecting the "Shell" tab in the Replit terminal
 
-## If you opened this repository in Glitch:
-
-- skip the [clone](#clone) step, start at [install](#install)
-
 ## Clone
 
 ```sh

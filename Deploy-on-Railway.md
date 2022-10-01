@@ -1,14 +1,23 @@
-# [![Deploy on Railway](https://binbashbanana.github.io/deploy-buttons/buttons/remade/railway.svg)](https://railway.app/new/template?template=https://github.com/holy-unblocker/website-aio)
-
 # Manual Link
 
-`https://railway.app/new/template?template=https://github.com/[GITHUB USERNAME]/website-aio`
+`https://github.com/[GITHUB USERNAME]/website-aio.git`
+
+# Using templates
+
+1. Go to the [template creation page](https://railway.app/button).
+2. Scroll down to Services
+3. Enter "website-aio" in Service Name
+4. Enter `https://github.com/holy-unblocker/website-aio.git` (or your MANUAL LINK if you forked) in Repository URL
+5. Click on Add Service
+6. Click on Create Template
+7. Open link to template
 
 # Beware
 
 Railway has confirmed this repository violates Railway's Fair Use policy. See [[circumventing deployment restrictions]] to prevent your deployment on Railway from being immediately flagged.
 
 > ## [Not Allowed](https://railway.app/legal/fair-use)
+>
 > - Mirrors/Userbots
 
 Deploy at your own risk.

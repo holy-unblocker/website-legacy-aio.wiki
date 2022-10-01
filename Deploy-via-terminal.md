@@ -10,7 +10,7 @@ Deploying Holy Unblocker through a terminal is made easy.
 ## Clone
 
 ```sh
-$ git clone https://github.com/e9x/website-aio.git
+$ git clone https://github.com/holy-unblocker/website-aio.git
 $ cd website-aio
 ```
 
@@ -21,6 +21,7 @@ $ npm install
 ```
 
 > If this takes long, you may attempt to omit dev dependencies:
+
 ```sh
 $ npm install --omit=dev
 ```

@@ -11,6 +11,7 @@ Deploying Holy Unblocker through a terminal is made easy.
 
 ```sh
 $ git clone https://github.com/holy-unblocker/website-aio.git
+> Cloning into website-aio...
 $ cd website-aio
 ```
 

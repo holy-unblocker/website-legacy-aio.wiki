@@ -10,7 +10,7 @@ Known services that website-aio can't be deployed to:
 
 ### Vercel
 
-Cloudflare Pages cannot start Holy Unblocker because Cloudflare Pages is a [static host](#static-hosting).
+Cloudflare Pages cannot start Holy Unblocker because Vercel is a [static host](#static-hosting).
 
 ### Cloudflare Pages
 

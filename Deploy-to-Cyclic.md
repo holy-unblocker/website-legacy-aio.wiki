@@ -2,4 +2,4 @@
 
 # Manual Link
 
-`https://deploy.cyclic.app/[GITHUB USERNAME]/website-aio/website-aio`
+`https://deploy.cyclic.app/[GITHUB USERNAME]/website-aio`

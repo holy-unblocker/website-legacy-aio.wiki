@@ -2,9 +2,13 @@ Deploying Holy Unblocker through a terminal is made easy.
 
 ## Prerequisites
 
-- NodeJS LTS
+- NodeJS > LTS ([linux](https://github.com/nodesource/distributions)) ([windows](https://nodejs.org/))
 
-website-aio only supports the latest LTS version of NodeJS! You can find scripts for installing LTS versions of NodeJS [here](https://github.com/nodesource/distributions) (Linux). If you're on Windows, see the [official NodeJS website](https://nodejs.org/).
+We don't support versions of NodeJS that are older than LTS. Running newer non-LTS versions may lead to weird behavior, however it should still work.
+
+**NodeJS LTS is currently 18.x. NodeJS 16 is unsupported and should not be used.**
+
+**Installing NodeJS via APT or any package manager may be outdated. Use [NodeSource](https://github.com/nodesource/distributions) instead.**
 
 > Don't copy the `$` in any of these commands when pasting in a terminal.
 

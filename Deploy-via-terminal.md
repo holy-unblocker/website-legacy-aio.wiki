@@ -6,9 +6,9 @@ Deploying Holy Unblocker through a terminal is made easy.
 
 We don't support versions of NodeJS that are older than LTS. Running newer non-LTS versions may lead to weird behavior, however it should still work.
 
-**NodeJS LTS is currently 18.x. NodeJS 16 is unsupported and should not be used.**
+> NodeJS LTS is currently 18.x. NodeJS 16 is unsupported and should not be used.
 
-**Installing NodeJS via APT or any package manager may be outdated. Use [NodeSource](https://github.com/nodesource/distributions) instead.**
+> The version of NodeJS that your package manager provides may be [severely outdated and vulnerable](https://gist.github.com/e9x/b549f46081ce794914461f2fbb9566bd). Use [NodeSource](https://github.com/nodesource/distributions) instead.
 
 > Don't copy the `$` in any of these commands when pasting in a terminal.
 

@@ -10,8 +10,6 @@ We don't support versions of NodeJS that are older than LTS. Running newer non-L
 
 > The version of NodeJS that your package manager provides may be [severely outdated and vulnerable](https://gist.github.com/e9x/b549f46081ce794914461f2fbb9566bd). Use [NodeSource](https://github.com/nodesource/distributions) instead.
 
-> Don't copy the `$` in any of these commands when pasting in a terminal.
-
 ## If you opened this repository in Replit:
 
 - skip the [clone](#clone) step, start at [install](#install)
@@ -20,21 +18,20 @@ We don't support versions of NodeJS that are older than LTS. Running newer non-L
 ## Clone
 
 ```sh
-$ git clone https://github.com/holy-unblocker/website-aio.git
-> Cloning into website-aio...
-$ cd website-aio
+git clone https://github.com/holy-unblocker/website-aio.git
+cd website-aio
 ```
 
 ## Install
 
 ```sh
-$ npm install
+npm install
 ```
 
 > If this takes long, you may attempt to omit dev dependencies:
 
 ```sh
-$ npm install --omit=dev
+npm install --omit=dev
 ```
 
 ## Start
@@ -42,11 +39,11 @@ $ npm install --omit=dev
 Once dependencies are installed, select the "Run" button on Replit or run:
 
 ```sh
-$ npm start
+npm start
 ```
 
 Alternatively, run on a port:
 
 ```sh
-$ PORT=8000 npm start
+PORT=8000 npm start
 ```

@@ -15,35 +15,46 @@ We don't support versions of NodeJS that are older than LTS. Running newer non-L
 - skip the [clone](#clone) step, start at [install](#install)
 - use the Replit terminal instead of the console by selecting "Shell" under tools or selecting the "Shell" tab in the Replit terminal
 
-## Clone
+## Steps
 
-```sh
-git clone https://github.com/holy-unblocker/website-aio.git
-cd website-aio
-```
+1. Clone
 
-## Install
+   ```sh
+   git clone https://github.com/holy-unblocker/website-aio.git
+   cd website-aio
+   ```
 
-```sh
-npm install
-```
+2. Install
 
-> If this takes long, you may attempt to omit dev dependencies:
+   ```sh
+   npm install
+   ```
 
-```sh
-npm install --omit=dev
-```
+   > If this takes long, you may attempt to omit dev dependencies:
 
-## Start
+   ```sh
+   npm install --omit=dev
+   ```
 
-Once dependencies are installed, select the "Run" button on Replit or run:
+3. Start
 
-```sh
-npm start
-```
+   Once dependencies are installed, select the "Run" button on Replit or run:
 
-Alternatively, run on a port:
+   ```sh
+   npm start
+   ```
 
-```sh
-PORT=8000 npm start
-```
+   Alternatively, run on a port:
+
+   ```sh
+   PORT=8080 npm start
+   ```
+
+   You can stop it at any time by pressing <kbd>CTRL</kbd> + <kbd>C</kbt>
+
+## What's next?
+
+If you aren't using Replit, you may want to explore:
+
+- [[Running in the background]]
+- Fixing SSL errors for Ultraviolet: [[Configure SSL]]
